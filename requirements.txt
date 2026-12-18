@@ -1,0 +1,4 @@
+python-telegram-bot>=21.0
+yt-dlp>=2025.1.0
+imageio-ffmpeg>=0.5.1
+python-dotenv>=1.0.0
